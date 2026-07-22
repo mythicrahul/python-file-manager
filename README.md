@@ -22,4 +22,4 @@ A lightweight, interactive command-line tool written in Python to help manage fi
 4. Execute the script using Python:
 
    ```bash
-   python file_manager.py
+   python file-manager.py
